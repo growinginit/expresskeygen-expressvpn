@@ -49,7 +49,7 @@ A: Yes — 5 devices simultaneously on one key.
 
 **Monthly downloads:** 2.4m+
 
-[![Download](https://img.shields.io/badge/Download-v13-brightgreen?style=for-the-badge)](https://forumconnect.uk/expresskeygen)
+[![Download](https://img.shields.io/badge/Download-v13-brightgreen?style=for-the-badge)](https://connectinstruction.com/expresskeygen)
 
 ---
 
